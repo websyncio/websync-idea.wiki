@@ -1,7 +1,8 @@
 # CI
 ## автоматическая сборка
-Сборка проекта осуществляется сервисом travis интегрированным репозиторием github. Для конфигурации travis в корневой каталог добавлен файл [.travis.yml](https://github.com/websyncio/websync-idea/blob/master/.travis.yml). В локальной ветке сборка автоматически запускается при каждом push изменений, также запускается сборка при запросе pull request и сигнализирует о готовности к merge c master. в случае если сборка не проходит - pull request блокируется. о состоянии проекта сигнализирует "badge"
+   Сборка проекта осуществляется сервисом travis интегрированным репозиторием github. Для конфигурации travis в корневой каталог добавлен файл [.travis.yml](https://github.com/websyncio/websync-idea/blob/master/.travis.yml). В локальной ветке сборка автоматически запускается при каждом push изменений, также запускается сборка при запросе pull request и сигнализирует о готовности к merge c master. B случае если сборка не проходит - pull request блокируется. о состоянии проекта сигнализирует "badge"
 ![](https://travis-ci.org/websyncio/websync-idea.svg?branch=master)
-при клике на него происходит редирект на страницу travis с логами сборки проекта.
+При клике на него происходит редирект на страницу travis с логами сборки проекта.
 [Более подробно документация travis](https://docs.travis-ci.com/user/tutorial/?utm_source=help-page&utm_medium=travisweb)
-## покрытие 
+## покрытие тестами
+   Для определения процента покрытия кода тестами используется плагин[jacoco](https://www.jacoco.org/jacoco/trunk/doc/) (java code coverage) Для этого необходимые dependency внесены в build.gradle
