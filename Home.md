@@ -5,4 +5,4 @@
 При клике на него происходит редирект на страницу travis с логами сборки проекта.
 [Более подробно документация travis](https://docs.travis-ci.com/user/tutorial/?utm_source=help-page&utm_medium=travisweb)
 ## покрытие тестами
-   Для определения процента покрытия кода тестами используется плагин[jacoco](https://www.jacoco.org/jacoco/trunk/doc/) (java code coverage) Для этого необходимые dependency внесены в build.gradle
+   Для определения процента покрытия кода тестами используется плагин[jacoco](https://www.jacoco.org/jacoco/trunk/doc/) (java code coverage) Для этого необходимые dependency внесены в [build.gradle](https://github.com/websyncio/websync-idea/blob/master/build.gradle), для сохранения результатов работы плагина используется сервис [codecov](https://codecov.io/) интегрированный с github
