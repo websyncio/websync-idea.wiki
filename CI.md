@@ -10,4 +10,4 @@ badge ![](https://codecov.io/gh/websyncio/websync-idea/branch/master/graph/badge
 ## запуск unit tectoв
 UNIT tectы автоматически запускаются при автосборке [travis](https://docs.travis-ci.com/user/tutorial/?utm_source=help-page&utm_medium=travisweb). результаты прохождения тестов можно увидеть в консоли лога сборки, наличие хотябы одного упавшего теста переводит билд в состояние failed
 ## статический анализ кода
-При клике на Codacy quality badge происходит редирект на app.codacy.com на страницу анализа кода и сщстояния pull requests  если они есть
+При клике на [Codacy quality badge](vvvv) происходит редирект на app.codacy.com на страницу анализа кода и сщстояния pull requests  если они есть
