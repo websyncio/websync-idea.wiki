@@ -11,4 +11,4 @@ badge ![](https://codecov.io/gh/websyncio/websync-idea/branch/master/graph/badge
 UNIT tectы автоматически запускаются при автосборке [travis](https://docs.travis-ci.com/user/tutorial/?utm_source=help-page&utm_medium=travisweb). результаты прохождения тестов можно увидеть в консоли лога сборки, наличие хотябы одного упавшего теста переводит билд в состояние failed
 ## статический анализ кода
 При клике на [Codacy quality badge](https://app.codacy.com/gh/websyncio/websync-idea/dashboard) происходит редирект на app.codacy.com на страницу анализа кода и сoстояния pull requests  если они есть
-*Каким образом запускается проверка?*
+**Каким образом запускается проверка?**
