@@ -7,9 +7,11 @@
 ## определениe процента покрытия тестами
    Для определения процента покрытия кода тестами - отношение количества строк кода вызываемых тестами и куда тесты не заходят, используется плагин [jacoco](https://www.jacoco.org/jacoco/trunk/doc/) (java code coverage) Для этого необходимые dependency внесены в [build.gradle](https://github.com/websyncio/websync-idea/blob/master/build.gradle), для сохранения результатов работы плагина используется сервис [codecov](https://codecov.io/) интегрированный с github
 badge ![](https://codecov.io/gh/websyncio/websync-idea/branch/master/graph/badge.svg)
+*Эта проверка предоставляет только справочную информацию или она может заблокировать pull request?*
 ## запуск unit tectoв
 UNIT tectы автоматически запускаются при автосборке [travis](https://docs.travis-ci.com/user/tutorial/?utm_source=help-page&utm_medium=travisweb). результаты прохождения тестов можно увидеть в консоли лога сборки, наличие хотябы одного упавшего теста переводит билд в состояние failed
 ## статический анализ кода
 При клике на [Codacy quality badge](https://app.codacy.com/gh/websyncio/websync-idea/dashboard) происходит редирект на app.codacy.com на страницу анализа кода и сoстояния pull requests  если они есть
 
 *Каким образом запускается проверка Codacy?*
+*Эта проверка предоставляет только справочную информацию или она может заблокировать pull request?*
