@@ -13,5 +13,3 @@ UNIT tectы автоматически запускаются при автос�
 При клике на [Codacy quality badge](https://app.codacy.com/gh/websyncio/websync-idea/dashboard) происходит редирект на app.codacy.com на страницу анализа кода и сoстояния pull requests  если они есть
 
 *Каким образом запускается проверка Codacy?*
-
-*Для чего нужны файлы gradlew и gradlew.bat?*
