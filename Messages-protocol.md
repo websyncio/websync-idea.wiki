@@ -20,9 +20,9 @@
 
 # Список команд
 * [get-modules](Messages-protocol#get-modules)
-* update-component-instance
-* get-component
-* update-component
+* [update-component-instance](Messages-protocol#update-component-instance)
+* [get-component](Messages-protocol#get-component)
+* [update-component](Messages-protocol#update-component)
 * [open-component](Messages-protocol#open-component)
 
 # Описания команд
