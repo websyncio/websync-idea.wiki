@@ -1,11 +1,16 @@
-Все json-запросы должны содержать поле “command".<br/><br/>
+# Формат сообщений
+Все json-запросы должны содержать поле “command".<br/>
+
 Пример запроса: 
 ```js
 {
     “command”: ”open-component”
 }
 ```
-А все json-ответы содержать поле “status", где 0-запрос обработан без ошибок, 1..255-коды возможных ошибок.<br/><br/>
+А все json-ответы содержать поле “status", <br/>
+“status”: 0 – okay<br/>
+“status”: не 0 – error, 1..255-коды возможных ошибок.
+
 Ответ: 
 ```js
 {
@@ -13,10 +18,15 @@
 }
 ```
 
-“status”: 0 – okay
-“status”: не 0 – error
+# Список команд
+* get-modules
+* update-component-instance
+* get-component
+* update-component
+* open-component
 
-# get-modules
+# Описания команд
+## get-modules
 Получить всё содержимое всех модулей в idea (первый запрос из pageeditor после подключения)<br/>
 
 Запрос:<br/>
@@ -35,7 +45,7 @@
 }
 ```
 
-# update-component-instance
+## update-component-instance
 Обновить компонентный инстанс для страницы или компонента (команда на синхронизацию, после того как компонентный инстанс изменён), может быть использована в обе стороны: idea <-> pageeditor<br/>
 
 Запрос:
@@ -55,7 +65,7 @@
 }
 ```
 
-# get-component
+## get-component
 Получить компонент или страницу, может быть использована в обе стороны: idea <-> pageeditor<br/>
 
 Запроc:
@@ -75,7 +85,7 @@
 }
 ```
 
-# update-component
+## update-component
 Обновить компонент или страницу (команда на синхронизацию, после того как компонент изменён), может быть использована в обе стороны: idea <-> pageeditor<br/>
 
 Запрос:
@@ -95,7 +105,7 @@
 }
 ```
 
-# open-component
+## open-component
 Открыть компонент или страницу в pageeditor (команда посылается из idea через экшн «open in pageeditor»)<br/>
 
 Запрос:
