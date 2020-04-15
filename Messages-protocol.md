@@ -2,7 +2,7 @@
 Пример запроса: 
 ```js
 {
-    “command”: ”open - component”
+    “command”: ”open-component”
 }
 ```
 А все json-ответы содержать поле “status", где 0-запрос обработан без ошибок, 1..255-коды возможных ошибок.<br/><br/>
@@ -61,7 +61,7 @@
 Запроc:
 ```js
 {
-    “command”: ”get - component”,
+    “command”: ”get-component”,
     “id”: “ < ID КОМПОНЕНТА > ”
 }
 ```
@@ -81,7 +81,7 @@
 Запрос:
 ```js
 {
-    “command”: ”update - component”,
+    “command”: ”update-component”,
     “data”: {
          < JSON - СТРУКТУРА, ОПИСЫВАЮЩАЯ ВСЕ JDI - ЭЛЕМЕНТЫ КОМПОНЕНТА >
     }
@@ -101,7 +101,7 @@
 Запрос:
 ```js
 {
-    “command”: ”open - component”,
+    “command”: ”open-component”,
     “id”: “ < ID КОМПОНЕНТА > ”
 }
 ```
