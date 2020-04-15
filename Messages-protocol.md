@@ -19,11 +19,11 @@
 ```
 
 # Список команд
-* [get-modules](.#get-modules)
+* [get-modules](Messages-protocol#get-modules)
 * update-component-instance
 * get-component
 * update-component
-* [open-component](.#open-component)
+* [open-component](Messages-protocol#open-component)
 
 # Описания команд
 ## get-modules
