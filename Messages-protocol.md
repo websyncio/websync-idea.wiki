@@ -19,7 +19,7 @@
 ```
 
 # Список команд
-* get-modules
+* [get-modules](##get-modules)
 * update-component-instance
 * get-component
 * update-component
