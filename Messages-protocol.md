@@ -21,7 +21,7 @@
 # Список команд
 Реализовано:
 * [get-modules](Messages-protocol#get-modules)
-* [update-component-instance](Messages-protocol#update-component-instance)
+* [update-component-instance](Messages-protocol#update-component-instance) <br/>
 Не реализовано
 * [get-component](Messages-protocol#get-component)
 * [update-component](Messages-protocol#update-component)
