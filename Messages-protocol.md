@@ -4,7 +4,8 @@
 Пример запроса: 
 ```js
 {
-    “command”: ”open-component”
+    “command”: ”open-component”,
+    “data”: ”данные команды (могут отсутсвовать)”
 }
 ```
 А все json-ответы содержать поле “status", <br/>
