@@ -21,7 +21,8 @@
 # Список команд
 Реализовано:
 * [get-modules](Messages-protocol#get-modules)
-* [update-component-instance](Messages-protocol#update-component-instance) <br/>
+* [update-component-instance](Messages-protocol#update-component-instance)
+* [select-file](Messages-protocol#select-file) <br/>
 
 Не реализовано:
 * [get-component](Messages-protocol#get-component)
@@ -67,24 +68,41 @@
     “error”: ” < ТЕКСТ ОПИСЫВАЮЩИЙ ПРИЧИНУ ОТКАЗА В ОБНОВЛЕНИИ > ”
 }
 ```
+## update-component-instance
+Обновить компонентный инстанс для страницы или компонента (команда на синхронизацию, после того как компонентный инстанс изменён), может быть использована в обе стороны: idea <-> pageeditor<br/>
 
-## get-component
-Получить компонент или страницу, может быть использована в обе стороны: idea <-> pageeditor<br/>
-
-Запроc:
+Запрос:
 ```js
 {
-    “command”: ”get-component”,
-    “id”: “ < ID КОМПОНЕНТА > ”
+    “command”: ”update-component-instance”,
+    “data”: {
+         < JSON - СТРУКТУРА, ОПИСЫВАЮЩАЯ ВСЕ ЭЛЕМЕНТЫ КОМПОНЕНТНОГО ИНСТАНСА(тип, названия поля, аттрибуты) >
+    }
 }
 ```
 Ответ:
 ```js
 {
-    “status”: 0..255,
-    “data”: {
-         < JSON - СТРУКТУРА, ОПИСЫВАЮЩАЯ ВСЕ JDI - ЭЛЕМЕНТЫ КОМПОНЕНТА >
-    }
+    “status ”: 0..255,
+    “error”: ” < ТЕКСТ ОПИСЫВАЮЩИЙ ПРИЧИНУ ОТКАЗА В ОБНОВЛЕНИИ > ”
+}
+```
+
+## select-file
+Отправить сообщение из идея-плагин в хром-плагин с уведомлением о выборе файла, 
+используется только в одну сторону: idea -> pageeditor<br/>
+
+Запроc:
+```js
+{
+    “command”: ”select-file”,
+    “data”: “ < НАЗВАНИЕ ФАЙЛА > ”
+}
+```
+Ответ (не обязателен):
+```js
+{
+    “status”: 0..255
 }
 ```
 
