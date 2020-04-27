@@ -46,9 +46,7 @@
 ```js
 {
     “status”: 0..255,
-    “data”: {
-         ["module-name-0","module-name-1",...]
-    }
+    “data”: ["module-name-0","module-name-1",...]
 }
 ```
 
@@ -58,7 +56,7 @@
 Запрос:<br/>
 ```js
 {
-    “command”: ”get-modules”,
+    “command”: ”get-module”,
     “data“: “module-name“
 }
 ```
