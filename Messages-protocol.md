@@ -23,18 +23,18 @@
 
 # Список команд
 Реализовано:
-* [get-modules](Messages-protocol#get-modules)
+* [get-modules](Messages-protocol#get-modules) (реализовано некорректно)
+* [get-module](Messages-protocol#get-module) (реализовано некорректно)
 * [update-component-instance](Messages-protocol#update-component-instance)
-* [select-file](Messages-protocol#select-file) <br/>
+* [show-component](Messages-protocol#show-component) <br/>
 
 Не реализовано:
 * [get-component](Messages-protocol#get-component)
 * [update-component](Messages-protocol#update-component)
-* [open-component](Messages-protocol#open-component)
 
 # Описания команд
-## get-modules
-Получить всё содержимое всех модулей в idea (первый запрос из pageeditor после подключения)<br/>
+## get-modules (реализовано некорректно)
+Получить список всех модулей (первый запрос из pageeditor после подключения)<br/>
 
 Запрос:<br/>
 ```js
@@ -47,7 +47,27 @@
 {
     “status”: 0..255,
     “data”: {
-         < JSON - СТРУКТУРА, ОПИСЫВАЮЩАЯ ВСЕ JDI - ЭЛЕМЕНТЫ ВСЕХ КОМПОНЕНТОВ ВСЕХ МОДУЛЕЙ >
+         ["module-name-0","module-name-1",...]
+    }
+}
+```
+
+## get-module (реализовано некорректно)
+Получить список всех модулйе (первый запрос из pageeditor после подключения)<br/>
+
+Запрос:<br/>
+```js
+{
+    “command”: ”get-modules”,
+    “data“: “module-name“
+}
+```
+Ответ:
+```js
+{
+    “status”: 0..255,
+    “data”: {
+          < JSON - СТРУКТУРА, ОПИСЫВАЮЩАЯ ВСЕ JDI - ЭЛЕМЕНТЫ ВСЕХ КОМПОНЕНТОВ ВЫБРАННОГО МОДУЛЯ >
     }
 }
 ```
@@ -123,13 +143,15 @@
 }
 ```
 
-## open-component
-Открыть компонент или страницу в pageeditor (команда посылается из idea через экшн «open in pageeditor»)<br/>
+## show-component
+Открыть компонент или страницу в pageeditor (команда посылается из idea через экшн «show in pageeditor»)<br/>
+Отправить сообщение из pageeditor'а в хром-плагин с уведомлением о выборе файла, 
+используется только в одну сторону: idea -> pageeditor<br/>
 
 Запрос:
 ```js
 {
-    “command”: ”open-component”,
+    “command”: ”show-component”,
     “id”: “ < ID КОМПОНЕНТА > ”
 }
 ```
