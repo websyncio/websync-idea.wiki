@@ -30,8 +30,8 @@
 
 Не реализовано:
 * [get-component](Messages-protocol#get-component)
-* [update-component/update-page](Messages-protocol#update-component)
-* [update-page](Messages-protocol#update-page)
+* [update-component](Messages-protocol#update-component/update-page)
+* [update-page](Messages-protocol#update-component/update-page)
 
 # Описания команд
 ## get-modules (реализовано некорректно)
