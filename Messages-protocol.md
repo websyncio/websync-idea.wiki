@@ -31,6 +31,7 @@
 Не реализовано:
 * [get-component](Messages-protocol#get-component)
 * [update-component](Messages-protocol#update-component)
+* [update-page](Messages-protocol#update-page)
 
 # Описания команд
 ## get-modules (реализовано некорректно)
@@ -92,15 +93,15 @@
 }
 ```
 
-## update-component
-Обновить компонент или страницу (команда на синхронизацию, после того как компонент изменён), может быть использована в обе стороны: idea <-> pageeditor<br/>
+## update-component/update-page
+Обновить компонент или страницу соответственно (команды на синхронизацию, после того как класс изменён), может быть использованы в обе стороны: idea <-> pageeditor<br/>
 
 Запрос:
 ```js
 {
-    “command”: ”update-component”,
+    “command”: ”update-component/update-page”,
     “data”: {
-         < JSON - СТРУКТУРА, ОПИСЫВАЮЩАЯ ВСЕ JDI - ЭЛЕМЕНТЫ КОМПОНЕНТА >
+         < JSON - СТРУКТУРА, ОПИСЫВАЮЩАЯ ВСЕ JDI - ЭЛЕМЕНТЫ КОМПОНЕНТА/СТРАНИЦЫ >
     }
 }
 ```
