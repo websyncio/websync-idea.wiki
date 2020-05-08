@@ -29,7 +29,6 @@
 * [show-component](Messages-protocol#show-component) <br/>
 
 Не реализовано:
-* [get-component](Messages-protocol#get-component)
 * [update-component](Messages-protocol#update-componentupdate-page)
 * [update-page](Messages-protocol#update-componentupdate-page)
 
