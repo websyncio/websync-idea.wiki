@@ -30,8 +30,8 @@
 
 Не реализовано:
 * [get-component](Messages-protocol#get-component)
-* [update-component](Messages-protocol#update-component/update-page)
-* [update-page](Messages-protocol#update-component/update-page)
+* [update-component](Messages-protocol##update-component/update-page)
+* [update-page](Messages-protocol##update-component/update-page)
 
 # Описания команд
 ## get-modules (реализовано некорректно)
@@ -52,7 +52,7 @@
 ```
 
 ## get-module (реализовано некорректно)
-Получить список всех модулйе (первый запрос из pageeditor после подключения)<br/>
+Получить список всех модулeй (первый запрос из pageeditor после подключения)<br/>
 
 Запрос:<br/>
 ```js
