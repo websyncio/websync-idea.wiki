@@ -30,7 +30,7 @@
 
 Не реализовано:
 * [get-component](Messages-protocol#get-component)
-* [update-component](Messages-protocol#update-component)
+* [update-component/update-page](Messages-protocol#update-component)
 * [update-page](Messages-protocol#update-page)
 
 # Описания команд
