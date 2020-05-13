@@ -26,7 +26,8 @@
 * [get-modules](Messages-protocol#get-modules) (реализовано некорректно)
 * [get-module](Messages-protocol#get-module) (реализовано некорректно)
 * [update-component-instance](Messages-protocol#update-component-instance)
-* [show-component](Messages-protocol#show-component) <br/>
+* [show-component](Messages-protocol#show-componentshow-page) <br/>
+* [show-page](Messages-protocol#show-componentshow-page) <br/>
 
 Не реализовано:
 * [update-component](Messages-protocol#update-componentupdate-page)
@@ -112,7 +113,7 @@
 }
 ```
 
-## show-component
+## show-component/show-page
 Открыть компонент или страницу в pageeditor (команда посылается из idea через экшн «show in pageeditor»).<br/>
 Отправить сообщение из pageeditor'а в хром-плагин с уведомлением о выборе файла, 
 используется только в одну сторону: idea -> pageeditor<br/>
@@ -120,7 +121,7 @@
 Запрос:
 ```js
 {
-    “command”: ”show-component”,
+    “command”: ”show-component/show-page”,
     “id”: “ < ID КОМПОНЕНТА > ”
 }
 ```
