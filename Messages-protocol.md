@@ -6,7 +6,7 @@
 Пример запроса: 
 ```js
 {
-    “type”: ”update-component”,
+    “type”: ”do-something”,
     “data”: { <данные команды (могут отсутствовать)> }
 }
 ```
@@ -20,7 +20,7 @@
 Ответ: 
 ```js
 {
-    “type”: ”update-component-response”,
+    “type”: ”do-something-response”,
     “status”: 0..255
     “error”: ” <ТЕКСТ ОПИСЫВАЮЩИЙ ПРИЧИНУ ОШИБКИ, если status не 0> ”
 }
