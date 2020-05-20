@@ -13,26 +13,28 @@
 А все json-ответы должны содержать поля “status" и “type", <br/>
 “status”: 0 – okay, команда успешно принята и исполнена<br/>
 “status”: не 0 – error, 1..255 - коды возможных ошибок.
+в случае ошибки в сообщение должен быть добавлен атрибут “error”:
+“error”: ” <ТЕКСТ ОПИСЫВАЮЩИЙ ПРИЧИНУ ОШИБКИ> ”
+
 
 Ответ: 
 ```js
 {
     “type”: ”update-component-response”,
-    “status”: 0
+    “status”: 0..255
 }
 ```
 
 # Список команд
-Реализовано:
-* [get-modules](Messages-protocol#get-modules) (реализовано некорректно)
-* [get-module](Messages-protocol#get-module) (реализовано некорректно)
+* [get-modules](Messages-protocol#get-modules)
+* [get-module](Messages-protocol#get-module)
 * [update-component-instance](Messages-protocol#update-component-instance)
-* [show-component](Messages-protocol#show-componentshow-page) <br/>
-* [show-page](Messages-protocol#show-componentshow-page) <br/>
-
-Не реализовано:
-* [update-component](Messages-protocol#update-componentupdate-page)
-* [update-page](Messages-protocol#update-componentupdate-page)
+* [show-component](Messages-protocol#show-componentshow-pageshow-site) <br/>
+* [show-page](Messages-protocol#show-componentshow-pageshow-site) <br/>
+* [show-site](Messages-protocol#show-componentshow-pageshow-site) <br/>
+* [update-component](Messages-protocol#update-componentupdate-pageupdate-site)
+* [update-page](Messages-protocol#update-componentupdate-pageupdate-site)
+* [update-site](Messages-protocol#update-componentupdate-pageupdate-site)
 
 # Описания команд
 ## get-modules
@@ -41,12 +43,13 @@
 Запрос:<br/>
 ```js
 {
-    “command”: ”get-modules”
+    “type”: ”get-modules”
 }
 ```
 Ответ:
 ```js
 {
+    “type”: ”get-modules-response”
     “status”: 0..255,
     “data”: ["module-name-0","module-name-1",...]
 }
@@ -58,13 +61,14 @@
 Запрос:<br/>
 ```js
 {
-    “command”: ”get-module”,
-    “data“: “module-name“
+    “type”: ”get-module”,
+    “moduleName“: “module-name“
 }
 ```
 Ответ:
 ```js
 {
+    “type”: ”get-module-response”
     “status”: 0..255,
     “data”: {
           < JSON - СТРУКТУРА, ОПИСЫВАЮЩАЯ ВСЕ JDI - ЭЛЕМЕНТЫ ВСЕХ КОМПОНЕНТОВ ВЫБРАННОГО МОДУЛЯ >
@@ -79,7 +83,7 @@
 Запрос:
 ```js
 {
-    “command”: ”update-component-instance”,
+    “type”: ”update-component-instance”,
     “moduleName”: ”<Имя модуля>”
     “data”: {
          < JSON - СТРУКТУРА, ОПИСЫВАЮЩАЯ ВСЕ ЭЛЕМЕНТЫ КОМПОНЕНТНОГО ИНСТАНСА(тип, названия поля, аттрибуты) >
@@ -89,18 +93,19 @@
 Ответ:
 ```js
 {
+    “type”: ”update-component-instance-response”,
     “status ”: 0..255,
     “error”: ” < ТЕКСТ ОПИСЫВАЮЩИЙ ПРИЧИНУ ОТКАЗА В ОБНОВЛЕНИИ > ”
 }
 ```
 
-## update-component/update-page
-Обновить компонент или страницу соответственно (команды на синхронизацию, после того как класс изменён), может быть использованы в обе стороны: idea <-> pageeditor<br/>
+## update-component/update-page/update-site
+Обновить компонент, страницу, сайт соответственно (команды на синхронизацию, после того как класс изменён), может быть использованы в обе стороны: idea <-> pageeditor<br/>
 
 Запрос:
 ```js
 {
-    “command”: ”update-component/update-page”,
+    “type”: ”update-component/update-page/update-site”,
     “data”: {
          < JSON - СТРУКТУРА, ОПИСЫВАЮЩАЯ ВСЕ JDI - ЭЛЕМЕНТЫ КОМПОНЕНТА/СТРАНИЦЫ >
     }
@@ -109,7 +114,8 @@
 Ответ:
 ```js
 {
-    “status ”: ”true / false”,
+    “type”: ”update-component-response/update-page-response/update-site-response”,
+    “status ”: 0..255,
     “error”: ” < ТЕКСТ ОПИСЫВАЮЩИЙ ПРИЧИНУ ОТКАЗА В ОБНОВЛЕНИИ > ”
 }
 ```
@@ -122,13 +128,14 @@
 Запрос:
 ```js
 {
-    “command”: ”show-component/show-page”,
-    “id”: “ < ID КОМПОНЕНТА > ”
+    “type”: ”show-component/show-page/show-site”,
+    “className”: “ < ID КОМПОНЕНТА > ”
 }
 ```
 Ответ (не обязательно):
 ```js
 {
+    “type”: ”show-component-response/show-page-response/show-site-response”,
     “status”: 0..255
 }
 ```
