@@ -107,7 +107,7 @@
 {
     “type”: ”update-component/update-page/update-site”,
     “data”: {
-         < JSON - СТРУКТУРА, ОПИСЫВАЮЩАЯ ВСЕ JDI - ЭЛЕМЕНТЫ КОМПОНЕНТА/СТРАНИЦЫ >
+         < JSON - СТРУКТУРА, ОПИСЫВАЮЩАЯ ВСЕ JDI - ЭЛЕМЕНТЫ КОМПОНЕНТА/СТРАНИЦЫ/САЙТА >
     }
 }
 ```
@@ -121,7 +121,7 @@
 ```
 
 ## show-component/show-page/show-site
-Открыть компонент или страницу в pageeditor (команда посылается из idea через экшн «show in pageeditor»).<br/>
+Открыть компонент, страницу, сайт соответственно в pageeditor (команда посылается из idea через экшн «show in pageeditor»).<br/>
 Отправить сообщение из pageeditor'а в хром-плагин с уведомлением о выборе файла, 
 используется только в одну сторону: idea -> pageeditor<br/>
 
@@ -129,7 +129,7 @@
 ```js
 {
     “type”: ”show-component/show-page/show-site”,
-    “className”: “ < ID КОМПОНЕНТА > ”
+    “className”: “ < ПОЛНОЕ ИМЯ КЛАССА КОМПОНЕНТА > ”
 }
 ```
 Ответ (не обязательно):
