@@ -137,7 +137,8 @@
 ```js
 {
     “type”: ”show-component-response/show-page-response/show-site-response”,
-    “status”: 0..255
+    “status”: 0..255,
+    “error”: ” < ТЕКСТ ОПИСЫВАЮЩИЙ ПРИЧИНУ ОТКАЗА > ”
 }
 ```
 
