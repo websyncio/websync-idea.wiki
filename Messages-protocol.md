@@ -120,7 +120,7 @@
 }
 ```
 
-## show-component/show-page
+## show-component/show-page/show-site
 Открыть компонент или страницу в pageeditor (команда посылается из idea через экшн «show in pageeditor»).<br/>
 Отправить сообщение из pageeditor'а в хром-плагин с уведомлением о выборе файла, 
 используется только в одну сторону: idea -> pageeditor<br/>
