@@ -63,7 +63,7 @@
 ```js
 {
     “type”: ”get-module”,
-    “moduleName“: “module-name“
+    “moduleName“: “<Имя модуля>“
 }
 ```
 Ответ:
